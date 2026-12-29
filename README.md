@@ -1,17 +1,23 @@
-﻿# Cisco Packet Tracer — Computer Networking Lab Suite
+# Computer Networking Labs
 
-Hands-on enterprise networking topologies and lab documentation built in **Cisco Packet Tracer** as part of my **Networking major** in B.Sc. Computer Science & Engineering at **BUBT**.
+Networks I built and tested in Cisco Packet Tracer and in the lab during my Computer Networking course at BUBT, August to November 2025. Each lab has a report with the address plan, the setup steps and the test results.
 
-## Repository Structure
-- `topologies/` — Interactive Cisco Packet Tracer (`.pkt`) network simulations covering Labs 01–10 and final topology practice.
-- `lab-reports/` — Step-by-step configuration guides, IP addressing tables, and verification outputs (`lab-01.pdf` to `lab-10.pdf`).
+## Labs
 
-## Key Networking Topics Covered
-- IPv4 Subnetting, VLSM & Hierarchical Addressing
-- VLANs, Trunking & Inter-VLAN Routing (Router-on-a-Stick)
-- Static & Dynamic Routing Protocols (RIP, OSPF, EIGRP)
-- Switching, STP & Enterprise LAN Design
-- Access Control Lists (ACLs), NAT, DHCP & Network Security Hardening
+| Lab | Topic | Report | Topology |
+| :-- | :-- | :-- | :-- |
+| 1 | Basic network topologies | [Report](lab-reports/Computer%20Networking%20lab-01.pdf) | [Open](topologies/Com-Net-Cis-01.pkt) |
+| 2 | Twisted pair (Cat-6) and coaxial cables | [Report](lab-reports/Computer%20Networking%20lab-02.pdf) | Hardware lab |
+| 3 | Subnetting, VLSM and static routing | [Report](lab-reports/Computer%20Networking%20lab-03.pdf) | [Open](topologies/Com-Net-Cis-03.pkt) |
+| 5 | OSPF with subnetting | [Report](lab-reports/Computer%20Networking%20lab-05.pdf) | [Open](topologies/Com-Net-Cis-05.pkt) |
+| 6 | Dynamic routing with RIP | [Report](lab-reports/Computer%20Networking%20lab-06.pdf) | [Open](topologies/Com-Net-Cis-06.pkt) |
+| 7 | DHCP on a router | [Report](lab-reports/Computer%20Networking%20lab-07.pdf) | [Open](topologies/Com-Net-Cis-07.pkt) |
+| 8 | DHCP, DNS and web servers | [Report](lab-reports/Computer%20Networking%20lab-08.pdf) | [Open](topologies/Com-Net-Cis-08.pkt) |
+| 9 | Network address translation (NAT) | [Report](lab-reports/Computer%20Networking%20lab-09.pdf) | [Open](topologies/Com-Net-Cis-09.pkt) |
+| 10 | Wireless network and e-mail | [Report](lab-reports/Computer%20Networking%20lab-10.pdf) | [Open](topologies/Com-Net-Cis-10.pkt) |
 
-## How to Open
-Install **Cisco Packet Tracer** (via Cisco Networking Academy) and open any `.pkt` file inside the `topologies/` folder.
+There is also a [final practice topology](topologies/final%20practice.pkt).
+
+## How to open the files
+
+Install Cisco Packet Tracer from Cisco Networking Academy, then open any `.pkt` file in `topologies/`.
