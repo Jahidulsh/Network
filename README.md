@@ -1,3 +1,5 @@
+<a href="https://jahidulsh.github.io/#network-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/desk-dark.webp"><img src="docs/desk-light.webp" alt="Two routers and a switch on a wooden desk, joined by coloured network cables" width="100%"></picture></a>
+
 # Computer Networking Labs
 
 Networks I built and tested in Cisco Packet Tracer and in the lab during my Computer Networking course at BUBT, August to November 2025. Each lab has a report with the address plan, the setup steps and the test results.
